@@ -52,6 +52,29 @@ npm run dev       # Starts Vite on http://localhost:5173 (bound to 0.0.0.0)
 | `npm run verify` | Round-trip test all formula solvers, formatting, KaTeX strings, and JSX TeX props |
 | `npm test` | Run `verify` followed by a full production build |
 
+## Run Locally from GitHub
+
+```bash
+git clone https://github.com/PANAKJ2409/PHYSICS-HUB.git
+cd PHYSICS-HUB
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173`. To create an optimized static build, run `npm run build` — the output in `dist/` works on any static host (GitHub Pages, Netlify, Vercel, Cloudflare Pages).
+
+## Host Free on GitHub Pages
+
+This repository includes `.github/workflows/deploy.yml`, which builds and publishes `dist/` automatically whenever `main` is updated.
+
+1. Merge your changes into the `main` branch on GitHub.
+2. In the GitHub repo, open **Settings → Pages**.
+3. Under **Build and deployment → Source**, choose **GitHub Actions** (not “Deploy from a branch”).
+4. Push to `main` (or open **Actions → Deploy to GitHub Pages → Run workflow**).
+5. Once the workflow finishes, your site is live at **`https://panakj2409.github.io/PHYSICS-HUB/`** (the exact URL also appears in the workflow summary).
+
+Pull requests against `main` also run `.github/workflows/ci.yml` (`npm test`).
+
 ## Project Structure
 
 ```text
