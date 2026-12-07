@@ -67,6 +67,8 @@ Open `http://localhost:5173`. To create an optimized static build, run `npm run 
 
 This repository includes `.github/workflows/deploy.yml`, which builds and publishes `dist/` automatically whenever `main` is updated.
 
+> **Note:** On GitHub Free, GitHub Pages requires a **public** repository (**Settings → General → Danger Zone → Change visibility → Public**). For private repos on free plans, use Netlify, Vercel, or Cloudflare Pages (`npm run build`, output folder `dist`).
+
 1. Merge your changes into the `main` branch on GitHub.
 2. In the GitHub repo, open **Settings → Pages**.
 3. Under **Build and deployment → Source**, choose **GitHub Actions** (not “Deploy from a branch”).
