@@ -1,0 +1,496 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Hub | Student Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">⚛</span>
+                <h2>Physics Hub</h2>
+            </div>
+
+            <p class="menu-heading">MAIN MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="#dashboard" class="nav-link active" data-page="dashboard">
+                    ▦ Dashboard
+                </a>
+
+                <a href="#syllabus" class="nav-link" data-page="syllabus">
+                 <span>▤</span> Syllabus
+                </a>
+
+                <a href="#notes" class="nav-link" data-page="notes">
+                 <span>≣</span> Study Notes
+                </a>
+                
+                <a href="#assignments" class="nav-link" data-page="assignments">
+                    ▨ Assignments
+                </a>
+
+                <a href="#papers" class="nav-link" data-page="papers">
+                    ▤ Previous Papers
+                </a>
+
+                <a href="#tests" class="nav-link" data-page="tests">
+                    ✓ Practice Tests
+                </a>
+
+                <a href="#announcements" class="nav-link" data-page="announcements">
+                    ♧ Announcements
+                </a>
+
+                <a href="admin.html" class="nav-link">
+                     🛡 Professor Portal
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Physics Department</p>
+                <small>Semester 1 · Student Portal</small>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div>
+                    <h2 id="page-heading">Student Dashboard</h2>
+                    <p>Physics Department / Semester 1</p>
+                </div>
+
+                <div class="profile-container">
+
+                    <button class="student-profile" id="profile-btn">
+                        <span class="profile-circle">S</span>
+                        <span>Student</span>
+                        <span class="dropdown-arrow"></span>
+                    </button>
+
+                    <div class="profile-dropdown" id="profile-dropdown" hidden>
+
+                        <div class="dropdown-header">
+                            <strong>Student Account</strong>
+                            <small>Welcome to Physics Hub</small>
+                        </div>
+
+                        <button class="dropdown-item" data-action="profile">
+                            👤 My Profile
+                        </button>
+
+                        <button class="dropdown-item" data-action="settings">
+                            ⚙ Settings
+                        </button>
+
+                        <hr>
+
+                        <button class="dropdown-item logout" data-action="logout">
+                            ↪ Logout
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD PAGE -->
+            <section id="dashboard" class="page-section">
+
+                <div class="welcome-banner">
+
+                    <div class="welcome-content">
+
+                        <p class="welcome-label">WELCOME TO PHYSICS HUB</p>
+
+                        <h1>Learn Physics Smarter.</h1>
+
+                        <p>
+                            Access your syllabus, study materials,
+                            assignments and previous-year papers
+                            in one place.
+                        </p>
+
+                        <button id="explore-btn" class="primary-btn">
+                            Explore Resources →
+                        </button>
+
+                    </div>
+
+                    <div class="atom-icon">
+                        <div class="atom-nucleus"></div>
+
+                        <div class="atom-orbit orbit-one">
+                            <span class="atom-electron"></span>
+                        </div>
+
+                        <div class="atom-orbit orbit-two">
+                            <span class="atom-electron"></span>
+                        </div>
+
+                        <div class="atom-orbit orbit-three">
+                            <span class="atom-electron"></span>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- RESOURCE CARDS -->
+                <div class="section-heading" id="resources">
+
+                    <h2>Academic Resources</h2>
+                    <p>Everything you need for Semester 1</p>
+
+                </div>
+
+
+                <div class="resource-grid">
+
+                    <div class="resource-card">
+                        <div class="card-icon blue">▤</div>
+                        <h3>Physics Syllabus</h3>
+                        <p>Explore all units and topics.</p>
+
+                        <button class="text-btn" data-target="syllabus">
+                            Explore →
+                        </button>
+                    </div>
+
+
+                    <div class="resource-card">
+                        <div class="card-icon green">▣</div>
+                        <h3>Study Notes</h3>
+                        <p>Access unit-wise PDF notes.</p>
+
+                        <button class="text-btn" data-target="notes">
+                            View Notes →
+                        </button>
+                    </div>
+
+
+                    <div class="resource-card">
+                        <div class="card-icon orange">▨</div>
+                        <h3>Assignments</h3>
+                        <p>Find questions and solutions.</p>
+
+                        <button class="text-btn" data-target="assignments">
+                            View Assignments →
+                        </button>
+                    </div>
+
+
+                    <div class="resource-card">
+                        <div class="card-icon purple">▤</div>
+                        <h3>Previous Papers</h3>
+                        <p>Practice previous-year questions.</p>
+
+                        <button class="text-btn" data-target="papers">
+                            View Papers →
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- BOTTOM PANELS -->
+                <div class="bottom-grid">
+
+                    <div class="info-panel">
+                        <h3>Important Updates</h3>
+                        <p>No new announcements currently.</p>
+                    </div>
+
+                    <div class="info-panel">
+                        <h3>Quick Information</h3>
+                        <p>Subject: Engineering Physics</p>
+                        <p>Semester: 1</p>
+                        <p>Department: Physics</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- SYLLABUS PAGE -->
+            <section id="syllabus" class="page-section" hidden>
+
+                <div class="content-panel">
+
+                    <h1>Physics Syllabus</h1>
+                    <p>Semester 1 · Complete unit-wise syllabus</p>
+
+                    <details class="unit-accordion">
+                        <summary>
+                            <div class="unit-number">01</div>
+                            <div class="unit-info">
+                                <h3>Atomic Structure, Quantum Physics & Statistical Mechanics</h3>
+                                <p>Unit I Syllabus</p>
+                            </div>
+                            <span class="unit-arrow">❯</span>
+                        </summary>
+
+                        <div class="unit-content" id="syllabus-unit-1">
+                            <p>Review of Atomic Structure and Statistical Mechanics: - Ideas on Atomic Structure, Quantum
+Mechanics, The Schrodinger Wave Equation, Statistical Mechanics, Bonding of atoms,
+Crystalline state
+Free electron theory, Density of states and energy band diagrams, Kronig-Penny model (to
+introduce origin of band gap), Energy bands in solids, E-k diagram, Direct and indirect band
+gaps, Types of electronic materials: metals, semiconductors, and insulators, Density of states,
+Occupation probability, Fermi level, Effective mass, Phonons.</p>
+                        </div>
+                    </details>
+
+
+                    <details class="unit-accordion">
+                        <summary>
+                            <div class="unit-number">02</div>
+                            <div class="unit-info">
+                                <h3>Semiconductor Physics & Carrier Transport</h3>
+                                <p>Unit II Syllabus</p>
+                            </div>
+                            <span class="unit-arrow">❯</span>
+                        </summary>
+
+                        <div class="unit-content" id="syllabus-unit-2">
+                            <p>Elemental and compound semiconductors , Intrinsic and extrinsic semiconductors, Dependence
+of Fermi level on carrier-concentration and temperature (equilibrium carrier statistics), Carrier
+generation and recombination, Carrier transport: diffusion and drift, The Hall Effect, Einstein
+Relations, Excess carriers in semiconductors p-n junction, Excess carriers and Quasi-Fermi
+Levels, Basic equations for semiconductor device operation, Solution of carrier transport
+equation.</p>
+                        </div>
+                    </details>
+
+
+                    <details class="unit-accordion">
+                        <summary>
+                            <div class="unit-number">03</div>
+                            <div class="unit-info">
+                                <h3>P-N Junctions & Optoelectronic Physics</h3>
+                                <p>Unit III Syllabus</p>
+                            </div>
+                            <span class="unit-arrow">❯</span>
+                        </summary>
+
+                        <div class="unit-content" id="syllabus-unit-3">
+                            <p>P-N Junctions: - The abrupt junction (Electric field, potential, capacitance), V-I characteristic of
+an ideal diode, a real diode. Metal-semiconductor junction (Ohmic and Schottky),
+Semiconductor materials of interest for optoelectronic devices
+Optical transitions in bulk semiconductors: absorption, spontaneous emission, and stimulated
+emission; Joint density of states, Density of states for photons, Transition rates (Fermi's golden
+rule), Optical loss and gain; Photovoltaic effect, Exciton, Drude model.</p>
+                        </div>
+                    </details>
+
+
+                    <details class="unit-accordion">
+                        <summary>
+                            <div class="unit-number">04</div>
+                            <div class="unit-info">
+                                <h3>Semiconductor Characterisation & Low-Dimensional Systems</h3>
+                                <p>Unit IV Syllabus</p>
+                            </div>
+                            <span class="unit-arrow">❯</span>
+                        </summary>
+
+                        <div class="unit-content" id="syllabus-unit-4">
+                            <p>Four-point probe and van der Pauw measurements for carrier density, resistivity, and hall
+mobility; Hot-point probe measurement, capacitance-voltage measurements, parameter
+extraction from diode I-V characteristics, DLTS, band gap by UV-Vis spectroscopy,
+absorption/transmission.
+Densityofstatesin2D, 1D and 0D (qualitatively). Practical examples of low-dimensional systems
+such as quantum wells, wires, and dots: design, fabrication, and characterization techniques.
+Heterojunctions and associated band- diagram</p>
+                        </div>
+                    </details>
+
+                </div>
+
+            </section>
+
+
+            <!-- NOTES PAGE - UNIT WISE -->
+            <section id="notes" class="page-section" hidden>
+
+                <div class="content-panel">
+
+                    <h1>Study Notes</h1>
+                    <p>Choose a unit to access all its study materials.</p>
+
+
+                    <!-- UNIT I -->
+                    <details class="unit-accordion">
+                        <summary>
+                            <div class="unit-number">01</div>
+                            <div class="unit-info">
+                                <h3>Unit I Notes</h3>
+                                <p>All study materials for Unit I</p>
+                            </div>
+                            <span class="unit-arrow">❯</span>
+                        </summary>
+
+                        <div class="unit-content">
+                            <div id="notes-unit-1-materials" class="live-material-list">
+                                <p>Notes will appear here when uploaded.</p>
+                            </div>
+                        </div>
+                    </details>
+
+
+                    <!-- UNIT II -->
+                    <details class="unit-accordion">
+                        <summary>
+                            <div class="unit-number">02</div>
+                            <div class="unit-info">
+                                <h3>Unit II Notes</h3>
+                                <p>All study materials for Unit II</p>
+                            </div>
+                            <span class="unit-arrow">❯</span>
+                        </summary>
+
+                        <div class="unit-content">
+                            <div id="notes-unit-2-materials" class="live-material-list">
+                                <p>Notes will appear here when uploaded.</p>
+                            </div>
+                        </div>
+                    </details>
+
+
+                    <!-- UNIT III -->
+                    <details class="unit-accordion">
+                        <summary>
+                            <div class="unit-number">03</div>
+                            <div class="unit-info">
+                                <h3>Unit III Notes</h3>
+                                <p>All study materials for Unit III</p>
+                            </div>
+                            <span class="unit-arrow">❯</span>
+                        </summary>
+
+                        <div class="unit-content">
+                            <div id="notes-unit-3-materials" class="live-material-list">
+                                <p>Notes will appear here when uploaded.</p>
+                            </div>
+                        </div>
+                    </details>
+
+
+                    <!-- UNIT IV -->
+                    <details class="unit-accordion">
+                        <summary>
+                            <div class="unit-number">04</div>
+                            <div class="unit-info">
+                                <h3>Unit IV Notes</h3>
+                                <p>All study materials for Unit IV</p>
+                            </div>
+                            <span class="unit-arrow">❯</span>
+                        </summary>
+
+                        <div class="unit-content">
+                            <div id="notes-unit-4-materials" class="live-material-list">
+                                <p>Notes will appear here when uploaded.</p>
+                            </div>
+                        </div>
+                    </details>
+
+                </div>
+
+            </section>
+
+
+            <!-- ASSIGNMENTS PAGE -->
+            <section id="assignments" class="page-section" hidden>
+
+                <div class="content-panel">
+                    <h1>Assignments</h1>
+                    <p>Complete your subject assignments on time.</p>
+
+                    <div id="assignments-materials" class="live-material-list"></div>
+                </div>
+
+            </section>
+
+
+            <!-- PREVIOUS PAPERS PAGE -->
+            <section id="papers" class="page-section" hidden>
+
+                <div class="content-panel">
+                    <h1>Previous Year Papers</h1>
+                    <p>Prepare for examinations using previous papers.</p>
+
+                    <div id="papers-materials" class="live-material-list"></div>
+                </div>
+
+            </section>
+
+
+            <!-- PRACTICE TESTS PAGE -->
+            <section id="tests" class="page-section" hidden>
+
+                <div class="content-panel">
+                    <h1>Practice Tests</h1>
+                    <p>Test your Physics knowledge.</p>
+
+                    <div class="unit-card">
+                        <h3>Quantum Physics Quiz</h3>
+                        <p>Test your understanding of Unit 1.</p>
+                        <span class="status">Coming Soon</span>
+                    </div>
+
+                    <div class="unit-card">
+                        <h3>Semiconductor Quiz</h3>
+                        <p>Test your understanding of Unit 2.</p>
+                        <span class="status">Coming Soon</span>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- ANNOUNCEMENTS PAGE -->
+            <section id="announcements" class="page-section" hidden>
+
+                <div class="content-panel">
+                    <h1>Announcements</h1>
+                    <p>Latest updates from your professor.</p>
+
+                    <div class="unit-card">
+                        <h3>Welcome to Physics Hub!</h3>
+                        <p>Important academic updates will appear here.</p>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- CONNECT JAVASCRIPT -->
+    <script type="module" src="js/script.js"></script>
+
+</body>
+</html>

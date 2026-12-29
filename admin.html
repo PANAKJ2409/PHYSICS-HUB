@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Hub | Admin Dashboard</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <h2>Physics<span>Hub</span></h2>
+        <p class="sidebar-label">ADMIN PANEL</p>
+
+        <nav>
+        <a href="#dashboard" class="active">Dashboard</a>
+        <a href="#upload">Upload Materials</a>
+        <a href="#materials">Manage Materials</a>
+        <a href="#syllabus">Manage Syllabus</a>
+        <a href="index.html">Student Website ↗</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Administrator</p>
+            <small>Physics Department</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Manage your Physics Hub learning resources.</p>
+            </div>
+            <div class="admin-account">
+
+    <button type="button" class="admin-avatar" id="admin-login-toggle">
+        A
+    </button>
+
+    <div class="admin-login-dropdown" id="admin-login-dropdown" hidden>
+
+        <div class="login-heading">
+            <h3>Professor Login</h3>
+            <p id="auth-status">Sign in to manage Physics Hub.</p>
+        </div>
+
+        <form id="professor-login-form">
+
+            <div class="form-group">
+                <label for="professor-email">Email Address</label>
+                <input
+                    type="email"
+                    id="professor-email"
+                    placeholder="Professor email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="professor-password">Password</label>
+                <input
+                    type="password"
+                    id="professor-password"
+                    placeholder="Enter password"
+                    required
+                >
+            </div>
+
+            <button type="submit" id="professor-login-btn">
+                Login
+            </button>
+
+        </form>
+
+        <button type="button" id="professor-logout-btn" hidden>
+            Logout
+        </button>
+
+        <p id="login-message"></p>
+
+    </div>
+
+</div>
+        </header>
+        <!-- WELCOME SCREEN - VISIBLE BEFORE PROFESSOR LOGIN -->
+
+<section class="welcome-screen" id="welcome-screen">
+
+    <div class="welcome-content">
+
+        <span class="welcome-tag">PHYSICS HUB · ADMIN PORTAL</span>
+
+        <h1>Where Physics Meets <span>Possibility.</span></h1>
+
+        <p>
+            Your central workspace to manage study materials,
+            assignments, previous year papers and learning resources.
+        </p>
+
+        
+<button type="button" class="welcome-login-btn" id="welcome-login-btn">
+    <span>Access Professor Portal</span>
+    <span>→</span>
+</button>
+
+
+        <div class="welcome-info">
+            <span class="status-dot"></span>
+            Professor authentication required
+        </div>
+
+    </div>
+
+    <div class="physics-visual">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="physics-core">⚛</div>
+
+        <div class="physics-symbol symbol-one">+</div>
+        <div class="physics-symbol symbol-two">−</div>
+        <div class="physics-symbol symbol-three">e⁻</div>
+        <div class="physics-symbol symbol-four">hν</div>
+
+    </div>
+
+    <div class="unit-preview">
+
+        <div class="unit-preview-heading">
+            <span>YOUR LEARNING SPACE</span>
+            <span>04 UNITS</span>
+        </div>
+
+        <div class="unit-preview-grid">
+
+            <div class="unit-preview-card">
+                <span class="unit-number">01</span>
+                <span class="unit-symbol">◉</span>
+                <h3>Modern Physics</h3>
+                <p>Quantum mechanics & atomic structure</p>
+            </div>
+
+            <div class="unit-preview-card">
+                <span class="unit-number">02</span>
+                <span class="unit-symbol">◈</span>
+                <h3>Semiconductors</h3>
+                <p>Charge carriers & p-n junctions</p>
+            </div>
+
+            <div class="unit-preview-card">
+                <span class="unit-number">03</span>
+                <span class="unit-symbol">⌁</span>
+                <h3>Electronic Devices</h3>
+                <p>Diodes & optoelectronics</p>
+            </div>
+
+            <div class="unit-preview-card">
+                <span class="unit-number">04</span>
+                <span class="unit-symbol">◎</span>
+                <h3>Characterisation</h3>
+                <p>Materials & measurement techniques</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <section id="dashboard">
+            <h2 class="section-heading">Overview</h2>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <p>Total Materials</p>
+                    <h2 id="total-materials">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Notes</p>
+                    <h2 id="total-notes">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Assignments</p>
+                    <h2 id="total-assignments">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Previous Papers</p>
+                    <h2 id="total-papers">0</h2>
+                </div>
+            </div>
+        </section>
+
+        <section id="upload" class="upload-section">
+            <h2 class="section-heading">Upload New Material</h2>
+
+            <div class="upload-card">
+                <form id="upload-form">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="material-title">Material Title</label>
+                            <input
+                                type="text"
+                                id="material-title"
+                                placeholder="e.g. Intrinsic Semiconductor Notes"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="material-type">Material Type</label>
+                            <select id="material-type" required>
+                                <option value="">Select Type</option>
+                                <option value="Notes">Notes</option>
+                                <option value="Assignment">Assignment</option>
+                                <option value="Previous Paper">Previous Paper</option>
+                                <option value="Important Questions">Important Questions</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="unit">Select Unit</label>
+                            <select id="unit" required>
+                                <option value="">Select Unit</option>
+                                <option value="Unit 1">Unit 1</option>
+                                <option value="Unit 2">Unit 2</option>
+                                <option value="Unit 3">Unit 3</option>
+                                <option value="Unit 4">Unit 4</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group file-group">
+                      <label for="drive-link">Google Drive PDF Link</label>
+                      <input
+                      type="url"
+                     id="drive-link"
+                     placeholder="Paste Google Drive PDF link here"
+                     required
+                      >
+                     <small>
+                     Upload your PDF to Google Drive, set access to
+                       Anyone with the link – Viewer, and paste its link here.
+                      </small>
+                    </div>
+
+                    <button type="submit" class="upload-btn">
+                        + Add Material
+                    </button>
+
+                    <p id="upload-message"></p>
+
+                </form>
+            </div>
+        </section>
+
+        <section id="materials" class="materials-section">
+            <h2 class="section-heading">Manage Materials</h2>
+
+            <div class="table-card">
+                <div class="table-header">
+                    <h3>Uploaded Resources</h3>
+                    <span id="material-count">0 materials</span>
+                </div>
+
+                <div class="table-scroll">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Title</th>
+                                <th>Unit</th>
+                                <th>Type</th>
+                                <th>File</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="materials-list">
+                            <tr>
+                                <td colspan="5" class="empty-message">
+                                    No materials added yet.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+        <script type="module" src="js/admin.js"></script>
+</body>
+</html>

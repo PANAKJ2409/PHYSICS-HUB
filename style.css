@@ -1,0 +1,1242 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f5fa;
+    color: #172b46;
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 270px;
+    background: #142f50;
+    color: white;
+    padding: 30px 22px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 65px;
+}
+
+.logo h2 {
+    font-size: 25px;
+}
+
+.logo-icon {
+    font-size: 35px;
+    color: #65aaff;
+}
+
+.menu-heading {
+    color: #9db4cf;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #e4ecf7;
+    padding: 17px 15px;
+    border-radius: 9px;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    background: #25496e;
+}
+
+.nav-link.active {
+    background: #294d70;
+    color: white;
+    font-weight: bold;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 35px;
+    color: #c3d2e4;
+    line-height: 1.8;
+}
+
+.sidebar-footer small {
+    color: #91a9c5;
+}
+
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px 40px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 38px;
+}
+
+.topbar h2 {
+    font-size: 28px;
+    margin-bottom: 7px;
+}
+
+.topbar p {
+    color: #71839c;
+}
+
+.student-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-circle {
+    width: 48px;
+    height: 48px;
+    background: #dceaff;
+    color: #1764d9;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+
+/* WELCOME BANNER */
+
+.welcome-banner {
+    background: #193e66;
+    color: white;
+    padding: 45px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 340px;
+    margin-bottom: 45px;
+}
+
+.welcome-content {
+    max-width: 680px;
+}
+
+.welcome-label {
+    color: #8bc3ff;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.welcome-banner h1 {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.welcome-banner p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.primary-btn {
+    margin-top: 28px;
+    padding: 16px 25px;
+    background: #62a7f7;
+    color: #102e50;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.primary-btn:hover {
+    background: #8bc3ff;
+}
+
+.atom-icon {
+    font-size: 100px;
+    color: #8bc3ff;
+    padding: 20px;
+}
+
+
+/* RESOURCE CARDS */
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #71839c;
+}
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.resource-card {
+    background: white;
+    padding: 30px;
+    border: 1px solid #e1e7f0;
+    border-radius: 13px;
+    transition: 0.2s;
+}
+
+.resource-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(20, 47, 80, 0.08);
+}
+
+.card-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    margin-bottom: 22px;
+}
+
+.blue {
+    background: #dceaff;
+    color: #1764d9;
+}
+
+.green {
+    background: #d9fbe8;
+    color: #0b9b54;
+}
+
+.orange {
+    background: #ffecd5;
+    color: #ef791c;
+}
+
+.purple {
+    background: #f0e1ff;
+    color: #9b45dc;
+}
+
+.resource-card h3 {
+    margin-bottom: 12px;
+}
+
+.resource-card p {
+    color: #71839c;
+    line-height: 1.5;
+}
+
+.text-btn {
+    margin-top: 20px;
+    background: none;
+    border: none;
+    color: #1764d9;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* BOTTOM PANELS */
+
+.bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.info-panel {
+    background: white;
+    border: 1px solid #e1e7f0;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.info-panel h3 {
+    margin-bottom: 15px;
+}
+
+.info-panel p {
+    color: #71839c;
+    margin-bottom: 8px;
+}
+
+
+/* OTHER PAGE SECTIONS */
+
+.content-panel {
+    background: white;
+    padding: 35px;
+    border-radius: 13px;
+    border: 1px solid #e1e7f0;
+}
+
+.content-panel h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.content-panel > p {
+    color: #71839c;
+    margin-bottom: 28px;
+}
+
+.unit-card {
+    padding: 23px;
+    border: 1px solid #e1e7f0;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    background: #fbfcff;
+}
+
+.unit-card h3 {
+    margin-bottom: 10px;
+}
+
+.unit-card p {
+    color: #71839c;
+    line-height: 1.6;
+}
+
+.status {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 12px;
+    background: #fff0d9;
+    color: #9a6000;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+
+/* HIDE PAGE SECTIONS */
+
+.page-section[hidden] {
+    display: none !important;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+
+    .resource-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .atom-icon {
+        font-size: 70px;
+    }
+}
+
+@media (max-width: 750px) {
+
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .logo {
+        margin-bottom: 25px;
+    }
+
+    .menu-heading {
+        margin-bottom: 10px;
+    }
+
+    .sidebar-nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sidebar-footer {
+        margin-top: 20px;
+    }
+
+    .main-content {
+        padding: 22px 16px;
+    }
+
+    .welcome-banner {
+        padding: 25px;
+        min-height: auto;
+    }
+
+    .welcome-banner h1 {
+        font-size: 30px;
+    }
+
+    .atom-icon {
+        display: none;
+    }
+
+    .resource-grid,
+    .bottom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar h2 {
+        font-size: 22px;
+    }
+}
+/* PROFILE DROPDOWN */
+
+.profile-container {
+    position: relative;
+}
+
+.student-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #172b46;
+    font-size: 15px;
+}
+
+.dropdown-arrow {
+    font-size: 20px;
+}
+
+.profile-dropdown {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 220px;
+    background: white;
+    border: 1px solid #e1e7f0;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    padding: 12px;
+    z-index: 100;
+}
+
+.profile-dropdown[hidden] {
+    display: none !important;
+}
+
+.dropdown-header {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.dropdown-header small {
+    color: #71839c;
+}
+
+.dropdown-item {
+    width: 100%;
+    padding: 12px;
+    text-align: left;
+    border: none;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 7px;
+    color: #172b46;
+}
+
+.dropdown-item:hover {
+    background: #f0f4fa;
+}
+
+.dropdown-item.logout {
+    color: #dc3545;
+}
+
+.profile-dropdown hr {
+    border: none;
+    border-top: 1px solid #e1e7f0;
+    margin: 8px 0;
+}
+
+/* =================================
+   PHYSICS SYLLABUS DESIGN
+================================= */
+
+.syllabus-header {
+    background: linear-gradient(120deg, #193e66, #285b89);
+    color: white;
+    padding: 35px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.course-label {
+    color: #9acbff;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.syllabus-header h1 {
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.syllabus-header p {
+    color: #d5e6f7;
+}
+
+.syllabus-symbol {
+    font-size: 65px;
+    color: #a5d2ff;
+}
+
+.syllabus-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.syllabus-summary div {
+    background: white;
+    padding: 22px;
+    border: 1px solid #e1e7f0;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.syllabus-summary strong {
+    font-size: 21px;
+    color: #193e66;
+}
+
+.syllabus-summary span {
+    color: #71839c;
+    font-size: 14px;
+}
+
+.syllabus-title {
+    margin-bottom: 20px;
+}
+
+.syllabus-title h2 {
+    margin-bottom: 8px;
+}
+
+.syllabus-title p {
+    color: #71839c;
+}
+
+
+/* UNIT ACCORDION */
+
+.unit-accordion {
+    background: white;
+    border: 1px solid #e1e7f0;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.unit-accordion summary {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.unit-accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.unit-accordion summary:hover {
+    background: #f7faff;
+}
+
+.unit-number {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: #e5efff;
+    color: #1764d9;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.unit-info {
+    flex: 1;
+}
+
+.unit-info h3 {
+    margin-bottom: 7px;
+    font-size: 17px;
+}
+
+.unit-info p {
+    color: #71839c;
+    font-size: 14px;
+}
+
+.unit-arrow {
+    font-size: 24px;
+    color: #71839c;
+    transition: transform 0.4s;
+}
+
+.unit-accordion[open] .unit-arrow {
+    transform: rotate(90deg);
+}
+
+.unit-content {
+    border-top: 1px solid #e1e7f0;
+    padding: 24px 30px 25px 88px;
+    background: #fbfcff;
+}
+
+.unit-content h4 {
+    margin-bottom: 15px;
+    color: #193e66;
+}
+
+.unit-content ul {
+    padding-left: 20px;
+}
+
+.unit-content li {
+    color: #52657d;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+
+/* OFFICIAL SYLLABUS BOX */
+
+.official-syllabus {
+    background: white;
+    border: 1px solid #e1e7f0;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.official-syllabus h3 {
+    margin-bottom: 8px;
+}
+
+.official-syllabus p {
+    color: #71839c;
+    font-size: 14px;
+}
+
+.pdf-btn {
+    padding: 12px 18px;
+    background: #e8edf4;
+    color: #71839c;
+    border: none;
+    border-radius: 8px;
+    cursor: not-allowed;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 750px) {
+
+    .syllabus-header {
+        padding: 25px;
+    }
+
+    .syllabus-header h1 {
+        font-size: 26px;
+    }
+
+    .syllabus-symbol {
+        font-size: 40px;
+    }
+
+    .syllabus-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .unit-accordion summary {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .unit-content {
+        padding: 20px;
+    }
+
+    .official-syllabus {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* =================================
+   TOPIC NOTES PAGE
+================================= */
+
+.topic-link {
+    border: none;
+    background: transparent;
+    color: #2563eb;
+    font-size: 14px;
+    cursor: pointer;
+    text-align: left;
+    padding: 3px 0;
+    font-family: inherit;
+    transition: color 0.2s ease;
+}
+
+.topic-link:hover {
+    color: #142f50;
+    text-decoration: underline;
+}
+
+.back-btn {
+    background: white;
+    color: #193e66;
+    border: 1px solid #dce5f0;
+    padding: 11px 18px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 22px;
+    font-weight: 600;
+}
+
+.back-btn:hover {
+    background: #eaf2fc;
+}
+
+.topic-header {
+    background: linear-gradient(120deg, #142f50, #285b89);
+    color: white;
+    padding: 35px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+}
+
+.topic-header h1 {
+    font-size: 28px;
+    margin: 15px 0 10px;
+    line-height: 1.4;
+}
+
+.topic-header p {
+    color: #d5e5f7;
+    font-size: 14px;
+}
+
+.topic-materials {
+    background: white;
+    padding: 28px;
+    border: 1px solid #e3e9f1;
+    border-radius: 15px;
+}
+
+.topic-materials h2 {
+    color: #193e66;
+    margin-bottom: 10px;
+}
+
+.topic-description {
+    color: #8492a6;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.empty-materials {
+    background: #f8faff;
+    border: 1px dashed #cbd8e8;
+    border-radius: 12px;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.empty-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.empty-materials h3 {
+    color: #193e66;
+    margin-bottom: 10px;
+}
+
+.empty-materials p {
+    color: #8492a6;
+    font-size: 14px;
+}
+#topic-view[hidden] {
+    display: none !important;
+}
+
+#topic-view:not([hidden]) {
+    display: block;
+}
+
+/* =========================================
+   PHYSICS HUB - MODERN TOPIC CARDS
+========================================= */
+
+/* Remove default bullet styling */
+.unit-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+/* Individual topic card */
+.unit-content li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+}
+
+/* Topic button */
+.topic-link {
+    width: 100%;
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding: 15px 18px;
+
+    background: #ffffff;
+    border: 1px solid #e2eaf4;
+    border-radius: 12px;
+
+    color: #193e66;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+/* Add topic number */
+.topic-link::before {
+    counter-increment: topic-counter;
+    content: counter(topic-counter, decimal-leading-zero);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 38px;
+    height: 38px;
+
+    background: #eaf2ff;
+    color: #2563eb;
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Add right arrow */
+.topic-link::after {
+    content: "→";
+    color: #2563eb;
+    font-size: 21px;
+    margin-left: auto;
+
+    transition: transform 0.25s ease;
+}
+
+/* Hover effect */
+.topic-link:hover {
+    background: #f5f9ff;
+    border-color: #7eafff;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(37, 99, 235, 0.09);
+}
+
+.topic-link:hover::after {
+    transform: translateX(5px);
+}
+
+/* Keyboard accessibility */
+.topic-link:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* Reset numbering for each unit */
+.unit-accordion .unit-content ul {
+    counter-reset: topic-counter;
+}
+
+/* Mobile responsive design */
+@media (max-width: 750px) {
+    .unit-content ul {
+        grid-template-columns: 1fr;
+    }
+}
+/* Remove underline from topic cards and arrows */
+.topic-link {
+    text-decoration: none !important;
+}
+
+.topic-link::before,
+.topic-link::after {
+    text-decoration: none !important;
+}
+.topic-link:hover {
+    text-decoration: none !important;
+}
+
+/* Uploaded study materials */
+
+.uploaded-material-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.uploaded-material-card h3 {
+    font-size: 16px;
+    color: #1e3553;
+    margin-bottom: 7px;
+}
+
+.uploaded-material-card p {
+    font-size: 13px;
+    color: #78869a;
+}
+
+.open-pdf-btn {
+    background: #1d4e89;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.open-pdf-btn:hover {
+    background: #153b6b;
+}
+
+/* Live resources populated from the Admin Dashboard */
+.live-material-list { display: grid; gap: 12px; }
+.live-material-list .uploaded-material-card { margin-top: 0; }
+
+
+/* ==========================================
+   PHYSICS HUB - STUDENT DASHBOARD POLISH
+========================================== */
+
+/* Premium welcome banner */
+.welcome-banner {
+    background:
+        radial-gradient(circle at 85% 20%, rgba(70, 150, 255, 0.20), transparent 30%),
+        linear-gradient(125deg, #142f50, #1c4774, #17385f);
+
+    border: 1px solid rgba(139, 195, 255, 0.15);
+    box-shadow: 0 15px 40px rgba(20, 47, 80, 0.12);
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Welcome heading */
+.welcome-banner h1 {
+    letter-spacing: -1px;
+    line-height: 1.2;
+}
+
+/* Welcome paragraph */
+.welcome-banner p {
+    color: #e0ebf8;
+}
+
+/* Atom illustration animation */
+.atom-icon {
+    animation: atomFloat 4s ease-in-out infinite;
+    filter: drop-shadow(0 0 15px rgba(139, 195, 255, 0.3));
+}
+
+@keyframes atomFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Premium explore button */
+.primary-btn {
+    transition: all 0.25s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(0, 0, 0, 0.18);
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .atom-icon {
+        animation: none;
+    }
+
+    .primary-btn {
+        transition: none;
+    }
+}
+
+
+/* =================================
+   ANIMATED PHYSICS HUB LOGO
+================================= */
+
+.logo-icon {
+    display: inline-block;
+    animation: atomLogoSpin 12s linear infinite,
+               atomLogoGlow 3s ease-in-out infinite alternate;
+    transform-origin: center;
+}
+
+@keyframes atomLogoSpin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes atomLogoGlow {
+    from {
+        text-shadow: 0 0 4px rgba(101, 170, 255, 0.3);
+    }
+    to {
+        text-shadow:
+            0 0 10px rgba(101, 170, 255, 0.8),
+            0 0 20px rgba(101, 170, 255, 0.4);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .logo-icon {
+        animation: none;
+    }
+}
+
+/* Animated Atom Illustration */
+.atom-icon {
+    position: relative;
+    width: 190px;
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.atom-nucleus {
+    position: absolute;
+    width: 17px;
+    height: 17px;
+    background: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #8bc3ff,
+                0 0 25px #65aaff,
+                0 0 40px #65aaff;
+    z-index: 2;
+}
+
+.atom-orbit {
+    position: absolute;
+    width: 170px;
+    height: 65px;
+    border: 2px solid rgba(139, 195, 255, 0.8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.orbit-one {
+    transform: rotate(0deg);
+    animation: atomRotateOne 4s linear infinite;
+}
+
+.orbit-two {
+    transform: rotate(60deg);
+    animation: atomRotateTwo 4s linear infinite;
+}
+
+.orbit-three {
+    transform: rotate(120deg);
+    animation: atomRotateThree 4s linear infinite;
+}
+
+.atom-electron {
+    width: 11px;
+    height: 11px;
+    background: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #65aaff,
+                0 0 20px #65aaff;
+    transform: translateX(5px);
+}
+
+@keyframes atomRotateOne {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes atomRotateTwo {
+    from { transform: rotate(60deg); }
+    to { transform: rotate(420deg); }
+}
+
+@keyframes atomRotateThree {
+    from { transform: rotate(120deg); }
+    to { transform: rotate(480deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .orbit-one,
+    .orbit-two,
+    .orbit-three {
+        animation: none;
+    }
+}
+
+
+/* Fix: Make electrons move independently */
+.atom-orbit {
+    animation: none !important;
+    position: absolute;
+    display: block;
+}
+
+.atom-electron {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 0 10px #65aaff,
+                0 0 20px #65aaff,
+                0 0 30px #65aaff;
+
+    offset-path: ellipse(85px 32.5px at 50% 50%);
+    offset-rotate: 0deg;
+    animation: electronMove 3s linear infinite;
+}
+
+.orbit-two .atom-electron {
+    animation-duration: 3.8s;
+}
+
+.orbit-three .atom-electron {
+    animation-duration: 4.5s;
+}
+
+@keyframes electronMove {
+    from { offset-distance: 0%; }
+    to { offset-distance: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .atom-electron {
+        animation: none;
+    }
+}
+
+/* Give each electron a different direction */
+.orbit-one .atom-electron {
+    animation-direction: normal;
+    animation-delay: 0s;
+}
+
+.orbit-two .atom-electron {
+    animation-direction: reverse;
+    animation-delay: 0s;
+}
+
+.orbit-three .atom-electron {
+    animation-direction: normal;
+    animation-delay: -1.5s;
+}
